@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Image Gallery</title>
+   <link rel="stylesheet" href="style.css">
+   <style>
+   
+   </style>
+</head>
+<body>
+    <div class="galary-container">
+         <h1>Interactive Image Gallery</h1>
+         <div class="filter-buttons">
+            <button class="btn active" data-filter="all">All</button>
+            <button class="btn" data-filter="nature">Nature</button>
+            <button class="btn" data-filter="animal">Animals</button>
+            <button class="btn" data-filter="art">Art</button>
+         </div>
+         <div class="galary-grid" >
+          <div class="grid-item" data-value="nature">
+            <img src="images/Nature1.jpg" alt="">
+        </div>
+          <div class="grid-item" data-value="nature">
+            <img src="images/nature2.jpg" alt="">
+        </div>
+          <div class="grid-item" data-value="nature">
+            <img src="images/nature3 .jpg" alt="">
+        </div>
+          <div class="grid-item" data-value="nature">
+            <img src="images/nature4.jpg" alt="">
+        </div>
+          <div class="grid-item" data-value="animal">
+            <img src="images/animal1.jpg" alt="">
+        </div>
+          <div class="grid-item" data-value="animal">
+            <img src="images/animal2.jpg" alt="">
+        </div>
+          <div class="grid-item" data-value="animal">
+       <img src="images/animal3.jpg" alt="">
+        </div>
+          <div class="grid-item" data-value="animal">
+            <img src="images/animal4.jpg" alt="">
+        </div>
+          <div class="grid-item" data-value="art">
+            <img src="images/art1.jpg" alt="">
+        </div>
+          <div class="grid-item" data-value="art">
+            <img src="images/art2.jpg" alt="">
+        </div>
+          <div class="grid-item"data-value="art">
+            <img src="images/art3.jpg" alt="">
+        </div >
+          <div class="grid-item"data-value="art">
+            <img src="images/art4.jpg" alt="">
+        </div>
+
+         </div>
+    </div>
+    <div class="lightbox" id="lightbox">
+        <span class="close-btn">&times;</span>
+         <button class="nav-btn prev-btn">&#10094;</button>
+         <div id="lightbox-content">
+            <img  id="lightbox-image" src="" alt="">
+            <div id="lightbox-caption"></div>
+         </div>
+         <button class="nav-btn next-btn">&#10095;</button>
+         
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
